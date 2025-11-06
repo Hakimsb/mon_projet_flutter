@@ -17,12 +17,23 @@ class MainApp extends StatelessWidget {
             children: [
               Text("c'est l'atelier 2"),
               Text('hello world'),
-                 ],
-                  )
-           
+             // Container stylisé
+              Container(
+                margin: EdgeInsets.all(25),
+                padding: EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: Colors.blueAccent,
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: Text(
+                  "ma 2e boite stylisée",
+                  style: TextStyle( color: Colors.amberAccent, fontSize: 18,),
+                ),
+              ),
+ ],
           ),
         ),
+      ),
     );
-    
   }
 }
