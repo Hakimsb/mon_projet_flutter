@@ -50,6 +50,23 @@ class MainApp extends StatelessWidget {
               
               ],
             ) ,
+            Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment:CrossAxisAlignment.center,
+              children: [
+                Text('titre principale',style: TextStyle(fontSize: 16)),
+                SizedBox(height: 20,),
+                Text('Sous-titre ou desciption'),
+                Icon(Icons.thumb_up,color: Colors.grey,)
+                
+
+
+              ],
+            
+              
+
+            )
+
            ],
           ),
         ),
